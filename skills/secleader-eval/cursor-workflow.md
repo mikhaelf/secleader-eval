@@ -1,6 +1,6 @@
 # Cursor agent workflow
 
-Use this when running in Cursor. Claude and other hosts can ignore this file.
+Use this when running in Cursor. Claude, Antigravity, and other hosts can ignore this file.
 
 ## Mode B — JD URL fetch order
 

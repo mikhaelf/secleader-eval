@@ -1,6 +1,6 @@
 # secleader-eval — Senior Leadership Opportunity Evaluator
 
-An agent skill for **Claude** and **Cursor** that evaluates companies and job postings for senior leaders (Manager / Director / VP / C-level) across security, engineering, product, and regulated-industry functions. It replaces subjective cheerleading with a data-driven scorecard, sourced narrative, and a clear **Pursue / Learn More / Pass** recommendation.
+An agent skill for **Claude**, **Cursor**, and **Antigravity** that evaluates companies and job postings for senior leaders (Manager / Director / VP / C-level) across security, engineering, product, and regulated-industry functions. It replaces subjective cheerleading with a data-driven scorecard, sourced narrative, and a clear **Pursue / Learn More / Pass** recommendation.
 
 ## What it does
 
@@ -32,28 +32,34 @@ Work arrangement (onsite / hybrid / remote) is reported as a neutral fact — no
 | --- | --- |
 | **Claude Skills** | [docs/claude.md](docs/claude.md) — download `.skill` zip, upload or double-click |
 | **Cursor Skills** | [docs/cursor.md](docs/cursor.md) — copy folder to `~/.cursor/skills/` or use `@secleader-eval` |
+| **Antigravity** | [docs/antigravity.md](docs/antigravity.md) — install as a native plugin (`~/.gemini/config/plugins/`) or standalone skill (`~/.gemini/config/skills/`) |
 
-Build both packages from source:
+Build all packages from source:
 
 ```bash
 ./scripts/package-skill.sh
-# dist/secleader-eval.skill       (Claude)
-# dist/secleader-eval-cursor.zip  (Cursor)
+# dist/secleader-eval.skill                     (Claude)
+# dist/secleader-eval-cursor.zip                (Cursor)
+# dist/secleader-eval-antigravity-plugin.zip    (Antigravity plugin)
 ```
 
 ## Repository layout
 
 ```
-secleader-eval/           # installable skill folder (both platforms)
-├── SKILL.md              # core workflow
-├── cursor-workflow.md    # Cursor-only: browser JD fetch, parallel research
-├── output-template.md    # report structure
-├── scoring.md            # internal scoring rules
-└── profile.example.md    # optional personal overrides → profile.md
+plugin.json                       # Antigravity plugin manifest
+skills/
+└── secleader-eval/               # installable skill folder (all platforms)
+    ├── SKILL.md                  # core workflow
+    ├── antigravity-workflow.md   # Antigravity-only: browser subagent, parallel search, artifacts
+    ├── cursor-workflow.md        # Cursor-only: browser JD fetch, parallel research
+    ├── output-template.md        # report structure
+    ├── scoring.md                # internal scoring rules
+    └── profile.example.md        # optional personal overrides → profile.md
 docs/
-├── claude.md             # Claude install & usage
-├── cursor.md             # Cursor install & usage
-└── images/               # screenshots
+├── antigravity.md                # Antigravity install & usage
+├── claude.md                     # Claude install & usage
+├── cursor.md                     # Cursor install & usage
+└── images/                       # screenshots
 ```
 
 ## Disclaimer

@@ -1,0 +1,17 @@
+{
+  "name": "secleader-eval",
+  "displayName": "SecLeader Eval",
+  "version": "0.3.0",
+  "description": "Evaluates companies and job postings for senior leaders across security, engineering, product, and regulated-industry functions with a quantified scorecard and Pursue / Learn More / Pass recommendation.",
+  "author": {
+    "name": "Mikhael Felker",
+    "url": "https://github.com/mikhaelf"
+  },
+  "homepage": "https://github.com/mikhaelf/secleader-eval",
+  "repository": "https://github.com/mikhaelf/secleader-eval",
+  "suggestedPrompts": [
+    "Evaluate Acme Corp as an employer for a VP of Security",
+    "Score this senior security leadership job posting and flag any red flags",
+    "Research Example Corp as an employer for a Director of Engineering"
+  ]
+}

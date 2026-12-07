@@ -17,7 +17,7 @@
 
 ```bash
 git clone https://github.com/mikhaelf/secleader-eval.git
-cp -R secleader-eval/secleader-eval ~/.cursor/skills/secleader-eval
+cp -R secleader-eval/skills/secleader-eval ~/.cursor/skills/secleader-eval
 ```
 
 Or build the zip locally:
@@ -29,7 +29,7 @@ Or build the zip locally:
 
 ### Option C — Project skill (team sharing)
 
-Copy `secleader-eval/` into your project's `.cursor/skills/secleader-eval/` so collaborators get the same skill from the repo.
+Copy `skills/secleader-eval/` into your project's `.cursor/skills/secleader-eval/` so collaborators get the same skill from the repo.
 
 ## Invoke
 
@@ -56,7 +56,7 @@ cp ~/.cursor/skills/secleader-eval/profile.example.md \
 
 ## Cursor-specific features
 
-The skill includes [cursor-workflow.md](../secleader-eval/cursor-workflow.md):
+The skill includes [cursor-workflow.md](../skills/secleader-eval/cursor-workflow.md):
 
 - **Browser-first JD fetch** for Ashby / Greenhouse / Lever / Workday
 - **Parallel web research** across all five dimensions

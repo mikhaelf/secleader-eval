@@ -11,6 +11,8 @@ The default reader is risk-conscious and prefers explicit recommendations backed
 
 ## Platform notes
 
+**Antigravity:** Read [antigravity-workflow.md](antigravity-workflow.md) before research — `browser` subagent JD fetch, parallel `search_web` calls, native PDF reading, optional saved reports or artifacts.
+
 **Cursor:** Read [cursor-workflow.md](cursor-workflow.md) before research — browser-first JD fetch, parallel searches, optional saved reports.
 
 **Optional profile:** If `profile.md` exists in this skill directory, read it first and apply any hard-pass rules (contract-only, comp floor, location constraints) as overrides.
@@ -35,7 +37,7 @@ Adapt dimension 2 searches to the resolved function (e.g., CISO/Head of Security
 
 **Mode B — A specific role** provided as a job-posting URL or an attached/pasted JD. Evaluate *that specific role* at that company. Fetch the URL (or read the attachment) first and extract the role title, responsibilities, work type, employment terms, comp range if stated, and reporting line directly from the posting — these override generic assumptions. Then research the company around that role.
 
-If a job-posting URL renders as JavaScript and returns only metadata (common with Ashby, Greenhouse, Lever, and Workday), treat this as **DEGRADED input**. In Cursor, use the browser workflow in [cursor-workflow.md](cursor-workflow.md) before falling back to web search. Tell the user the JD didn't fully render; key fields (reporting line, comp, location/work type) may be provisional. Ask the user to paste the full JD or attach a PDF before treating the evaluation as final.
+If a job-posting URL renders as JavaScript and returns only metadata (common with Ashby, Greenhouse, Lever, and Workday), treat this as **DEGRADED input**. In Antigravity, use the `browser` subagent workflow in [antigravity-workflow.md](antigravity-workflow.md); in Cursor, use the browser workflow in [cursor-workflow.md](cursor-workflow.md) before falling back to web search. Tell the user the JD didn't fully render; key fields (reporting line, comp, location/work type) may be provisional. Ask the user to paste the full JD or attach a PDF before treating the evaluation as final.
 
 In both modes, run all five research dimensions below.
 
@@ -85,4 +87,4 @@ Identify applicable regimes (healthcare/HIPAA, financial/SOX/PCI, gov/FedRAMP/CM
 
 1. Produce the report using [output-template.md](output-template.md)
 2. Score using [scoring.md](scoring.md) — conservative; unknowns cap at ★★★☆☆
-3. If the user asks to save the report (Cursor), write `evals/{company-slug}-{YYYY-MM-DD}.md` in the workspace
+3. If the user asks to save the report (Antigravity / Cursor), write `evals/{company-slug}-{YYYY-MM-DD}.md` in the workspace (or save as an artifact in Antigravity if no workspace is active)
